@@ -1,4 +1,4 @@
-# Open-Motion Quick Start Guide
+# Open-Motion Developer Quickstart
 
 Optical blood-flow monitoring for human and animal research. Go from driver
 install to first scan in about ten minutes.
@@ -209,7 +209,7 @@ git push origin fix/short-description
 
 Ready to ship your first PR? Browse open issues, pick one, and we will review
 within 48 hours. Using Open-LIFU instead? See the
-[Open-LIFU Quick Start Guide](../openlifu/developer-quickstart.md).
+[Open-LIFU Developer Quickstart](../openlifu/developer-quickstart.md).
 
 ---
 

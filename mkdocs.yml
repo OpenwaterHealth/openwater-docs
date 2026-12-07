@@ -148,10 +148,9 @@ plugins:
 nav:
   - Open-LIFU:
       - Overview: openlifu/index.md
-      - Quick Start Guide: openlifu/developer-quickstart.md
+      - Quick Start Guide: openlifu/quickstart.md                # LBL-00007 Rev A — released via ECO-000401 (2026-12-07)
 
       - Using Open-LIFU:
-          # - Quickstart Guide: openlifu/quickstart.md            # AWAITING ECO — draft LBL-00007 Rev 2 (controlled doc; distinct from developer-quickstart.md)
           - User Manual: openlifu/user-manual.md
           - Creating & Editing Sonication Protocols: openlifu/sonication-protocols.md
           # - Onboarding: openlifu/onboarding.md                  # AWAITING ECO — draft, Product Management
@@ -162,6 +161,7 @@ nav:
           - Android App on Google Play: https://play.google.com/store/apps/details?id=health.openwater.openlifu3dscanner
 
       - Platform Development:
+          - Developer Quickstart: openlifu/developer-quickstart.md
           - The Open-LIFU System: openlifu/system.md
           - Software Development: openlifu/software.md
           - Hardware Development: openlifu/hardware.md
@@ -182,12 +182,13 @@ nav:
 
   - Open-Motion:
       - Overview: openmotion/index.md
-      - Quick Start Guide: openmotion/developer-quickstart.md
+      - Quick Start Guide: openmotion/quickstart.md              # LBL-00018 Rev A — released via ECO-000401 (2026-12-07)
 
       - Using Open-Motion:
           - User Manual: openmotion/user-manual.md                # LBL-00014 Rev A — released via ECO-000389 (2026-10-29)
 
       - Platform Development:
+          - Developer Quickstart: openmotion/developer-quickstart.md
           - The Open-Motion System: openmotion/system.md
           - Software Development: openmotion/software.md
           - Hardware Development: openmotion/hardware.md

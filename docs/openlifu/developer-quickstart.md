@@ -1,4 +1,4 @@
-# Open-LIFU Quick Start Guide
+# Open-LIFU Developer Quickstart
 
 Install the Desktop Application, or run from source at whichever layer of the
 software stack you need.
@@ -372,7 +372,7 @@ For the full capture and reconstruction workflow, see the
 
 Ready to ship your first PR? Browse open issues, pick one, and we will review
 within 48 hours. Using Open-Motion instead? See the
-[Open-Motion Quick Start Guide](../openmotion/developer-quickstart.md).
+[Open-Motion Developer Quickstart](../openmotion/developer-quickstart.md).
 
 ---
 

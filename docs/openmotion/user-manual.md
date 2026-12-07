@@ -82,7 +82,7 @@ laws and regulations pertaining to their particular indication.
 
 | For | See |
 |---|---|
-| Getting set up and running your first scan | [Quick Start Guide](developer-quickstart.md) |
+| Getting set up and running your first scan | [Quick Start Guide](quickstart.md) |
 | Hardware architecture and specifications | [The Open-Motion System](system.md) |
 | Synchronizing Open-Motion with another instrument | [External Connectivity](connectivity.md) |
 | Building on or extending the platform | [Software Development](software.md) |
