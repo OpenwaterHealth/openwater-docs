@@ -6,7 +6,8 @@ hide:
 
 <div class="ow-hero">
   <div class="ow-hero__inner">
-    <h1>Build the future of medical devices, in the open.</h1>
+    <span class="ow-hero__eyebrow">Openwater Documentation</span>
+    <h1>Set up, build on, and contribute to Open-LIFU and Open-Motion.</h1>
     <p>
       Openwater Developer Documentation for the Open-LIFU focused-ultrasound platform
       and the Open-Motion optical blood-flow imaging platform. Hardware, firmware, and

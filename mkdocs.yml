@@ -1,9 +1,10 @@
 # =============================================================================
-# Openwater Documentation — MkDocs configuration v5
-# Changes from v4:
-#   - Removed extra.homepage so clicking the logo navigates to the docs
-#     root (docs.openwater.health) instead of leaving the site for
-#     openwater.health. Standard docs-site convention.
+# Openwater Documentation — MkDocs configuration v6
+# Changes from v5:
+#   - Restored extra.homepage so clicking the header logo returns the user
+#     to openwater.health. openwater.health now links here from its
+#     "Documentation" nav tab, so the logo is the way back to the main site.
+#     The "Home" tab still returns to the docs root.
 # =============================================================================
 
 site_name: Openwater Documentation
@@ -216,6 +217,7 @@ nav:
 # Extra
 # -----------------------------------------------------------------------------
 extra:
+  homepage: https://openwater.health
   social:
     - icon: fontawesome/brands/github
       link: https://github.com/OpenwaterHealth
