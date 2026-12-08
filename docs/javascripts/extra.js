@@ -53,3 +53,18 @@ if (typeof document$ !== "undefined" && document$.subscribe) {
 } else {
   makeCardsClickable();
 }
+
+
+/* Header logo links to openwater.health (extra.homepage). Material labels it
+   with site_name, so relabel it to say where it actually goes. */
+function relabelHomeLogo() {
+  document.querySelectorAll("a.md-logo").forEach(function (a) {
+    a.setAttribute("title", "Back to openwater.health");
+    a.setAttribute("aria-label", "Back to openwater.health");
+  });
+}
+if (typeof document$ !== "undefined") {
+  document$.subscribe(relabelHomeLogo);
+} else {
+  document.addEventListener("DOMContentLoaded", relabelHomeLogo);
+}
