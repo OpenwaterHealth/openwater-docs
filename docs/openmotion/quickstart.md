@@ -5,7 +5,7 @@ description: The controlled quickstart for operating Open-Motion — setup and h
 
 # Open-Motion Quickstart Guide
 
-> **Document ID:** LBL-00018 · **Revision:** A · **Software:** Open-Motion Research v1.5.4 · **Released:** 2026-12-07
+> **Document ID:** LBL-00018 · **Revision:** A1 · **Software:** Open-Motion Research v1.5.4 · **Rev A released:** 2026-12-07
 
 ## Research use only
 
@@ -34,7 +34,7 @@ camera patterns, other body sites, troubleshooting, and error codes.
 It is a controlled document. The PDF below is the authoritative revision —
 this page summarizes and routes into it.
 
-[:material-file-document-outline: Download LBL-00018 Rev A (PDF, 12 pp.)](LBL-00018-RevA-RUO-Open-Motion-Quickstart-Guide.pdf){ .md-button .md-button--primary }
+[:material-file-document-outline: Download LBL-00018 Rev A1 (PDF, 12 pp.)](LBL-00018-RevA1-RUO-Open-Motion-Quickstart-Guide.pdf){ .md-button .md-button--primary }
 [:material-download: Latest software release](https://github.com/OpenwaterHealth/openmotion-bloodflow-app/releases/latest){ .md-button }
 
 ## Before the first session
@@ -98,7 +98,9 @@ is solid green.
 
 ---
 
-*This page reflects LBL-00018 Revision A, Open-Motion Research v1.5.4, released
-2026-12-07 (ECO-000401). All information is subject to change without notice.
-For the controlled revision, use the
-[PDF](LBL-00018-RevA-RUO-Open-Motion-Quickstart-Guide.pdf).*
+*This page summarizes LBL-00018 Revision A1, which updates Revision A
+(Open-Motion Research v1.5.4, released 2026-12-07 via ECO-000401). Rev A1
+changes the laser safety warning on page 9; this summary will be brought in
+line with it in the next ER update. All information is subject to change
+without notice. For the controlled revision, use the
+[PDF](LBL-00018-RevA1-RUO-Open-Motion-Quickstart-Guide.pdf).*
