@@ -183,7 +183,7 @@ nav:
 
   - Open-Motion:
       - Overview: openmotion/index.md
-      - Quick Start Guide: openmotion/quickstart.md              # LBL-00018 Rev A — released via ECO-000401 (2026-12-07)
+      - Quick Start Guide: openmotion/quickstart.md              # LBL-00018 Rev A1 (Rev A released via ECO-000401, 2026-12-07)
 
       - Using Open-Motion:
           - User Manual: openmotion/user-manual.md                # LBL-00014 Rev A — released via ECO-000389 (2026-10-29)
